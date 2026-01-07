@@ -1,13 +1,11 @@
-
-import { ScanBook } from './ScanBook'
+import { Library } from "./Library";
 
 function App() {
-
   return (
     <div>
-      <ScanBook />
+      <Library />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
